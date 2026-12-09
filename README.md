@@ -5,7 +5,7 @@ SPDX-License-Identifier: Apache-2.0
 
 # The IronCore plugin for Thatch
 
-What [Thatch](https://github.com/MalteJ/thatch) knows about
+What [Thatch](https://github.com/thatch2000/thatch) knows about
 [IronCore](https://github.com/ironcore-dev/ironcore), kept out of Thatch's
 core (Thatch's ADR 0008): machines, volumes, networks and the rest of an
 IronCore namespace, as an IronCore console. It is active in a window whose
